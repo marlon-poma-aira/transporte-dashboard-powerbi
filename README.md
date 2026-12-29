@@ -18,7 +18,7 @@ Trabajé en una empresa de transporte, donde preparaba reportes semanales de pag
 
 | Flota y combustible | Rutas y clientes |
 |---|---|
-| ![Flota y combustible](images/03_flota_combustible.png) | ![Rutas y clientes](images/04_rutas_clientes.png) |
+| <img width="872" height="487" alt="image" src="https://github.com/user-attachments/assets/5af09852-bf2c-43f1-b673-d2cff429991a" /> |<img width="869" height="490" alt="image" src="https://github.com/user-attachments/assets/91480f59-7fa9-4702-bc99-09fafbc7839d" />|
 
 ## El modelo de negocio (simulado)
 
