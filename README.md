@@ -14,7 +14,7 @@ Trabajé en una empresa de transporte, donde preparaba reportes semanales de pag
 
 | Rentabilidad | Liquidez y factoring |
 |---|---|
-| ![Rentabilidad](images/01_rentabilidad.png) | ![Liquidez y factoring](images/02_liquidez_factoring.png) |
+| <img width="874" height="481" alt="image" src="https://github.com/user-attachments/assets/4235f2ef-fa98-4518-acd9-172861270884" />| <img width="872" height="483" alt="image" src="https://github.com/user-attachments/assets/60272090-3492-45e9-a465-35718b8da188" />|
 
 | Flota y combustible | Rutas y clientes |
 |---|---|
